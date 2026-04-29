@@ -83,13 +83,12 @@ How can ride cancellations and booking patterns be analysed to improve service r
 ---
 
 ## Tableau Dashboard
-
-| Item                 | Details                                                                                              |
+| Item | Details |
 | -------------------- | ---------------------------------------------------------------------------------------------------- |
-| **Dashboard URL**    | *To be added after publishing*                                                                       |
-| **Executive View**   | *To be filled*                                                                                       |
-| **Operational View** | *To be filled*                                                                                       |
-| **Main Filters**     | *To be filled*                                                                                       |
+| **Dashboard URL** | [Root Cause Analysis Dashboard](https://public.tableau.com/views/SectionC-Group4-UberOlaRideAnalysis/RootCauseAnalysis-WhyCancellationsHappen) |
+| **Executive View** | [Executive KPI Dashboard](https://public.tableau.com/app/profile/rudraksh.rathod/viz/notebook1_17774550228100/Dashboard2) |
+| **Operational View** | [Business Recommendations Simulator](https://public.tableau.com/app/profile/dev.jindal/viz/DB3-DVA-CP2/BusinessRecommendationsImpactSimulator) |
+| **Main Filters** | Vehicle Type, Payment Method, Time of Day, Peak Hour, Weekend, Cancellation Reason |
 
 ---
 
