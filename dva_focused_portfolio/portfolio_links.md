@@ -23,15 +23,14 @@ Welcome! Below are the portfolio links of our team members.
 
 ---
 
-### 3. Dev Jindal
-- Role: Your Role
-- Portfolio: [Visit Portfolio](https://your-link-here.com)
-- GitHub: [GitHub Profile](https://github.com/username)
-- LinkedIn: [LinkedIn Profile](https://linkedin.com/in/username)
+### 3. Akhil Sharmna
+- Role: Strategy Lead 
+- Portfolio: [Visit Portfolio](https://github.com/AkhilSharma11681/data-portfolio)
+- GitHub: [GitHub Profile](https://github.com/AkhilSharma11681)
 
 ---
 
-### 4. Member Name
+### 4. Dev Jindal
 - Role: PPT & Quality Lead
 - Portfolio: [Visit Portfolio](https://devjin27.github.io/DVA-PORTFOLIO/)
 - GitHub: [GitHub Profile](https://github.com/DevJin27)
