@@ -94,25 +94,25 @@ How can ride cancellations and booking patterns be analysed to improve service r
 
 ## Key Insights
 
-1. Cancellation rates increase during peak hours
-2. Certain locations show consistently higher cancellation rates
-3. Driver-side cancellations are higher for longer-distance rides
-4. Vehicle type significantly impacts completion rates
-5. Payment methods influence cancellation behaviour
-6. High-demand periods lead to service inefficiencies
-7. Short-distance rides have higher completion rates
-8. Pricing variations impact booking success
-
+- Only 62.1% of bookings result in a completed ride — platform loses ₹2.1 Cr per period
+- Sahakar Nagar has 64.86% cancellation rate — highest risk pickup location
+- Driver cancellations (17.9%) exceed customer cancellations (10.2%) — policy problem, not demand problem
+- 20K+ driver cancellations have "No Reason" — indicates zero accountability enforcement
+- Cancellations are uniform across all 24 hours — problem is structural, not time-based
+- Vehicle breakdown causes 40.5% of all incomplete rides — maintenance checks missing
+- All 7 vehicle types have equal cancellation rates (~2,600 each) — systemic platform issue
+- Average driver rating is consistent ~4.0 across all vehicle types
 ---
 
 ## Recommendations
 
-| # | Insight                              | Recommendation                                | Expected Impact                 |
-| - | ------------------------------------ | --------------------------------------------- | ------------------------------- |
-| 1 | High peak-hour cancellations         | Introduce driver incentives during peak hours | Reduced cancellations           |
-| 2 | Location-based cancellation hotspots | Improve driver allocation in high-risk areas  | Better service reliability      |
-| 3 | Vehicle imbalance                    | Optimize vehicle distribution                 | Improved operational efficiency |
-| 4 | Payment-related cancellations        | Improve payment processing systems            | Enhanced user experience        |
+| # | Insight | Recommendation | Expected Impact |
+|---|---------|----------------|-----------------|
+| 1 | 17.9% driver cancellations = ₹1.01 Cr lost | Driver commitment incentive program during peak demand | Recover ₹25-30L |
+| 2 | 20K+ no-reason driver cancellations | 3-strike cancellation policy with earnings deduction | Recover ₹10-15L |
+| 3 | Top customer reason: driver not moving | In-app real-time driver ETA tracker feature | Recover ₹11.5L |
+| 4 | 9.8% bookings fail — no driver found | Geo-targeted driver recruitment in high-cancellation zones | ₹16.5L opportunity |
+| 5 | 40.5% incomplete rides = vehicle breakdown | Mandatory vehicle health check at driver login | 796 fewer failures |
 
 ---
 
