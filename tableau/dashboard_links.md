@@ -5,8 +5,8 @@
 
 | Item | Link |
 |---|---|
-| Tableau Public Dashboard | https://public.tableau.com/views/SectionC-Group4-UberOlaRideAnalysis/RootCauseAnalysis-WhyCancellationsHappen?:language=en-GB&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link |
-| Tableau Public Dashboard | https://public.tableau.com/views/DB3-DVA-CP2/BusinessRecommendationsImpactSimulator?:language=en-GB&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link |
+| Tableau Public Dashboard 2 |   https://public.tableau.com/views/DB3-DVA-CP2/BusinessRecommendationsImpactSimulator?:language=en-GB&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link |
+| Tableau Public Dashboard 3 | https://public.tableau.com/views/SectionC-Group4-UberOlaRideAnalysis/RootCauseAnalysis-WhyCancellationsHappen?:language=en-GB&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link |
 
 
 ## Screenshot Checklist
