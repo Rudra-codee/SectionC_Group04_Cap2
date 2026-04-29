@@ -25,7 +25,7 @@ Welcome! Below are the portfolio links of our team members.
 
 ### 3. Akhil Sharmna
 - Role: Strategy Lead 
-- Portfolio: [Visit Portfolio](https://github.com/AkhilSharma11681/data-portfolio)
+- Portfolio: [Visit Portfolio](https://github.com/AkhilSharma11681/data-potfolio)
 - GitHub: [GitHub Profile](https://github.com/AkhilSharma11681)
 
 ---
