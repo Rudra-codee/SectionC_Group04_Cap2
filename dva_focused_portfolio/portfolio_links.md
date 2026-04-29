@@ -23,7 +23,7 @@ Welcome! Below are the portfolio links of our team members.
 
 ---
 
-### 3. Member Name
+### 3. Dev Jindal
 - Role: Your Role
 - Portfolio: [Visit Portfolio](https://your-link-here.com)
 - GitHub: [GitHub Profile](https://github.com/username)
@@ -32,10 +32,10 @@ Welcome! Below are the portfolio links of our team members.
 ---
 
 ### 4. Member Name
-- Role: Your Role
-- Portfolio: [Visit Portfolio](https://your-link-here.com)
-- GitHub: [GitHub Profile](https://github.com/username)
-- LinkedIn: [LinkedIn Profile](https://linkedin.com/in/username)
+- Role: PPT & Quality Lead
+- Portfolio: [Visit Portfolio](https://devjin27.github.io/DVA-PORTFOLIO/)
+- GitHub: [GitHub Profile](https://github.com/DevJin27)
+- LinkedIn: [LinkedIn Profile](https://linkedin.com/in/dev-jindal-)
 
 ---
 
