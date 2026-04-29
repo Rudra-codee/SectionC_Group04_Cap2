@@ -1,0 +1,8 @@
+services:
+  - type: static_site
+    name: tableau-site
+    env: static
+    branch: main
+    buildCommand: ""
+    staticPublishPath: tableau
+    plan: free
