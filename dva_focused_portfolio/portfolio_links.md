@@ -38,11 +38,12 @@ Welcome! Below are the portfolio links of our team members.
 
 ---
 
-### 5. Member Name
-- Role: Your Role
-- Portfolio: [Visit Portfolio](https://your-link-here.com)
-- GitHub: [GitHub Profile](https://github.com/username)
-- LinkedIn: [LinkedIn Profile](https://linkedin.com/in/username)
+### 5. Chaitanya Sai Meka
+- Role: Anaylsis Lead
+- Portfolio: [Visit Portfolio](https://chaitanyasai-meka.github.io/dva_portfolio/)
+- GitHub: [GitHub Profile](https://github.com/ChaitanyaSai-Meka)
+- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/chaitanya-sai-meka/)
+
 
 ---
 ### 6. Member Name
