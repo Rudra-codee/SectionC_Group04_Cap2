@@ -24,7 +24,7 @@
 | Role | Name | GitHub Username |
 |---|---|---|
 | Project Lead | Rudraksh Rathod | `Rudra-codee` |
-| Data Lead | _Name_ | `github-handle` |
+| Data Lead | Rudraksh Rathod | `Rudra-codee` |
 | ETL Lead | Akhil Nath reddy | `akhilnathreddy` |
 | Analysis Lead | Meka Chaitanya Sai | `chaitanyasai-meka` |
 | Visualization Lead | Manas Aniruddha Selukar | `manas-2212` |
