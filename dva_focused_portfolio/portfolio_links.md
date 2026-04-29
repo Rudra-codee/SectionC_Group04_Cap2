@@ -46,11 +46,11 @@ Welcome! Below are the portfolio links of our team members.
 
 
 ---
-### 6. Member Name
-- Role: Your Role
-- Portfolio: [Visit Portfolio](https://your-link-here.com)
-- GitHub: [GitHub Profile](https://github.com/username)
-- LinkedIn: [LinkedIn Profile](https://linkedin.com/in/username)
+### 6. Akhil Nath Reddy
+- Role: ETL lead
+- Portfolio: [Visit Portfolio](https://akhilnathreddy.github.io/dva_portfolio/)
+- GitHub: [GitHub Profile](https://github.com/akhilnathreddy)
+- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/akhil-nath-reddy-kommuru-9510b6323/)
 
 ---
 
