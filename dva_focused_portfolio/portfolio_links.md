@@ -17,9 +17,9 @@ Welcome! Below are the portfolio links of our team members.
 
 ### 2. Member Name
 - Role: Your Role
-- Portfolio: [Visit Portfolio](https://your-link-here.com)
-- GitHub: [GitHub Profile](https://github.com/username)
-- LinkedIn: [LinkedIn Profile](https://linkedin.com/in/username)
+- Portfolio: [Visit Portfolio](https://manas-2212.github.io/)
+- GitHub: [GitHub Profile](https://github.com/manas-2212)
+- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/manas-selukar-0a10312a8/)
 
 ---
 
