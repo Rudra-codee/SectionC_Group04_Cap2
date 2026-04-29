@@ -15,8 +15,8 @@ Welcome! Below are the portfolio links of our team members.
 
 ---
 
-### 2. Member Name
-- Role: Your Role
+### 2. Manas Selukar
+- Role: Visualization Lead
 - Portfolio: [Visit Portfolio](https://manas-2212.github.io/)
 - GitHub: [GitHub Profile](https://github.com/manas-2212)
 - LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/manas-selukar-0a10312a8/)
